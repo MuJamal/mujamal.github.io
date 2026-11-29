@@ -8,6 +8,6 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
 document.querySelectorAll('[data-n]').forEach(e=>io.observe(e));
 
 const pt=document.getElementById('pt');
-if(pt&&matchMedia('(pointer:fine)').matches){const im=pt.querySelector('img'),s=pt.querySelectorAll('.sh');
+if(pt&&matchMedia('(pointer:fine)').matches){const im=document.querySelector('.face'),s=pt.querySelectorAll('.sh');
  addEventListener('pointermove',e=>{const x=(e.clientX/innerWidth-.5),y=(e.clientY/innerHeight-.5);
-  im.style.transform=`rotateY(${x*9}deg) rotateX(${-y*9}deg)`;s.forEach((n,k)=>n.style.translate=`${x*(k?-26:26)}px ${y*(k?-26:26)}px`)})}
+  im.style.translate=`${x*-16}px ${y*-10}px`;s.forEach((n,k)=>n.style.translate=`${x*(k?-26:26)}px ${y*(k?-26:26)}px`)})}
