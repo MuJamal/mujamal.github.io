@@ -7,7 +7,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
  const t=setInterval(()=>{c=Math.min(n,c+s);e.target.textContent=c+(e.target.dataset.p||'');if(c>=n)clearInterval(t)},35)}));
 document.querySelectorAll('[data-n]').forEach(e=>io.observe(e));
 
-const pt=document.getElementById('pt');
+const pt=document.querySelector('.hero');
 if(pt&&matchMedia('(pointer:fine)').matches){const im=document.querySelector('.face'),s=pt.querySelectorAll('.sh');
  addEventListener('pointermove',e=>{const x=(e.clientX/innerWidth-.5),y=(e.clientY/innerHeight-.5);
   im.style.translate=`${x*-16}px ${y*-10}px`;s.forEach((n,k)=>n.style.translate=`${x*(k?-26:26)}px ${y*(k?-26:26)}px`)})}
